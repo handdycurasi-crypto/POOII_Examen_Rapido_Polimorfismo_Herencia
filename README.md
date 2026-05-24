@@ -10,8 +10,6 @@ Repositorio con los fragmentos de código incluidos en el examen parcial de Prog
 - **Curso:** Programación Orientada a Objetos II
 
 ## Archivos
-
-- `examen_parcial_pooII.tex`: documento LaTeX del trabajo.
 - `codigos/`: carpeta con los códigos extraídos del documento.
 
 ## Lista de códigos
